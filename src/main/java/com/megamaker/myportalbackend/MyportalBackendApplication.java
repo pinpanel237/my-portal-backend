@@ -1,13 +1,13 @@
-package com.megamaker.myportal;
+package com.megamaker.myportalbackend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MyportalApplication {
+public class MyportalBackendApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MyportalApplication.class, args);
+		SpringApplication.run(MyportalBackendApplication.class, args);
 	}
 
 }

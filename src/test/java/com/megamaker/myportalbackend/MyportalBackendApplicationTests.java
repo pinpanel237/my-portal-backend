@@ -1,10 +1,10 @@
-package com.megamaker.myportal;
+package com.megamaker.myportalbackend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class MyportalApplicationTests {
+class MyportalBackendApplicationTests {
 
 	@Test
 	void contextLoads() {
