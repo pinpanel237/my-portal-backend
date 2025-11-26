@@ -1,3 +1,14 @@
 spring:
   application:
     name: my-portal-backend
+
+  jpa:
+    properties:
+      hibernate:
+        default_schema: news
+
+  datasource:
+    driver-class-name:
+    url:
+    username:
+    password:
